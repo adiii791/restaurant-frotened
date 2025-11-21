@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Ordering System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍽️ Restaurant Ordering System</h1>
+        <div class="menu">
+            <h2>Menu</h2>
+            <ul id="menu-list">
+                <li onclick="addToOrder('Burger', 120)">Burger - ₹120</li>
+                <li onclick="addToOrder('Pizza', 250)">Pizza - ₹250</li>
+                <li onclick="addToOrder('Pasta', 180)">Pasta - ₹180</li>
+                <li onclick="addToOrder('Coffee', 60)">Coffee - ₹60</li>
+                <li onclick="addToOrder('Cold Drink', 40)">Cold Drink - ₹40</li>
+            </ul>
+        </div>
+
+        <div class="order">
+            <h2>Your Order</h2>
+            <ul id="order-list"></ul>
+            <p id="total">Total: ₹0</p>
+            <button onclick="clearOrder()">Clear Order</button>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
